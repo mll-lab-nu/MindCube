@@ -35,7 +35,7 @@
 
 ## 📢 Updates
 
-- **[2026-03-23]** We release the RL [training recipe](https://github.com/mll-lab-nu/VAGEN/tree/MindCube) and [checkpoints](https://huggingface.co/MLL-Lab/MindCube-RL-PlainCogMap-FromSFT). We also update our codebase and data (fixed some data bugs, so some reproduced results may differ from the previous version). The latest results and latest reproduced results can be found in our [paper](https://mind-cube.github.io/mindcube.pdf).
+- **[2026-03-23]** We release the RL [training recipe](https://github.com/mll-lab-nu/VAGEN/tree/refs/tags/MindCube) and [checkpoints](https://huggingface.co/MLL-Lab/MindCube-RL-PlainCogMap-FromSFT). We also update our codebase and data (fixed some data bugs, so some reproduced results may differ from the previous version). The latest results and latest reproduced results can be found in our [paper](https://mind-cube.github.io/mindcube.pdf).
 - **[2025-06-26]** Our paper is available on arXiv, check it out [here](https://arxiv.org/abs/2506.21458).
 - **[2025-06-24]** Our website is online, check it out [here](https://mind-cube.github.io/).
 - **[2025-06-23]** We open-source the MindCube framework and dataset.
@@ -420,7 +420,7 @@ We also provide a reinforcement learning (RL) training recipe for MindCube.
 
 ### RL Training Recipe
 
-Please refer to the [RL training branch](https://github.com/mll-lab-nu/VAGEN/tree/MindCube) for the full training recipe and instructions.
+Please refer to the [RL training code (tag `MindCube`)](https://github.com/mll-lab-nu/VAGEN/tree/refs/tags/MindCube) for the full training recipe and instructions.
 
 ### RL Checkpoints
 
